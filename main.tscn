@@ -1,0 +1,163 @@
+[gd_scene format=3 uid="uid://dy4aioh2n6pud"]
+
+[ext_resource type="Script" uid="uid://3tfwhga8sbah" path="res://ball.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://1wf32n4fqgxv" path="res://main.gd" id="1_7mycd"]
+[ext_resource type="Texture2D" uid="uid://c8gu562og48yw" path="res://icon.svg" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://4ny5cc5iqfhn" path="res://catpaddle.gd" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://30hs1t4j68wk" path="res://20241001_122550.jpg" id="4_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ddgwsjpx6fiw0" path="res://catbrick.tscn" id="5_lquwl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h2yge"]
+radius = 36.05551
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(22, 657.40295)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(15.000005, 1189.0349)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(218.5, 51)
+
+[node name="Node2D" type="Node2D" unique_id=937629732]
+script = ExtResource("1_7mycd")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1246813688]
+position = Vector2(556, 297)
+script = ExtResource("1_0xm2m")
+speed = 500
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=271156316]
+shape = SubResource("CircleShape2D_h2yge")
+
+[node name="Icon" type="Sprite2D" parent="CharacterBody2D" unique_id=213137025]
+scale = Vector2(0.49609375, 0.48046878)
+texture = ExtResource("1_ig7tw")
+
+[node name="20241001122550" type="Sprite2D" parent="CharacterBody2D" unique_id=732118004]
+position = Vector2(1.000061, -1)
+scale = Vector2(0.028985506, 0.029764744)
+texture = ExtResource("4_lquwl")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1790314629]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1301149570]
+position = Vector2(1157.8594, 322.64063)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=842078080]
+position = Vector2(-11, 321.58984)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=968415734]
+position = Vector2(579.9528, 658.29926)
+rotation = 1.5707964
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1443368863]
+position = Vector2(576, -7.5000005)
+rotation = 1.5707964
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="CharacterBody2D2" type="CharacterBody2D" parent="." unique_id=530975326]
+position = Vector2(564, 472)
+script = ExtResource("3_1bvp3")
+movementspeed = 900
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=1886318270]
+position = Vector2(-2, 1)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="20241001122550" type="Sprite2D" parent="CharacterBody2D2" unique_id=1874507972]
+position = Vector2(-2, 1)
+scale = Vector2(0.098278984, 0.023043709)
+texture = ExtResource("4_lquwl")
+
+[node name="Node2D18" parent="." unique_id=2003175276 instance=ExtResource("5_lquwl")]
+position = Vector2(683, 32)
+
+[node name="Node2D2" parent="." unique_id=939909645 instance=ExtResource("5_lquwl")]
+position = Vector2(97, 27)
+
+[node name="Node2D3" parent="." unique_id=12333466 instance=ExtResource("5_lquwl")]
+position = Vector2(168, 32)
+
+[node name="Node2D4" parent="." unique_id=354012540 instance=ExtResource("5_lquwl")]
+position = Vector2(233, 31)
+
+[node name="Node2D5" parent="." unique_id=1006185064 instance=ExtResource("5_lquwl")]
+position = Vector2(299, 31)
+
+[node name="Node2D6" parent="." unique_id=773985252 instance=ExtResource("5_lquwl")]
+position = Vector2(373, 31)
+
+[node name="Node2D8" parent="." unique_id=1776338872 instance=ExtResource("5_lquwl")]
+position = Vector2(74, 88)
+
+[node name="Node2D9" parent="." unique_id=786775939 instance=ExtResource("5_lquwl")]
+position = Vector2(150, 88)
+
+[node name="Node2D10" parent="." unique_id=2025565450 instance=ExtResource("5_lquwl")]
+position = Vector2(211, 85)
+
+[node name="Node2D11" parent="." unique_id=500859949 instance=ExtResource("5_lquwl")]
+position = Vector2(287, 87)
+
+[node name="Node2D7" parent="." unique_id=139055232 instance=ExtResource("5_lquwl")]
+position = Vector2(437, 31)
+
+[node name="Node2D12" parent="." unique_id=1514377048 instance=ExtResource("5_lquwl")]
+position = Vector2(366, 95)
+
+[node name="Node2D13" parent="." unique_id=627371863 instance=ExtResource("5_lquwl")]
+position = Vector2(455, 95)
+
+[node name="Node2D14" parent="." unique_id=22112900 instance=ExtResource("5_lquwl")]
+position = Vector2(514, 31)
+
+[node name="Node2D15" parent="." unique_id=1458693625 instance=ExtResource("5_lquwl")]
+position = Vector2(532, 99)
+
+[node name="Node2D16" parent="." unique_id=1722318650 instance=ExtResource("5_lquwl")]
+position = Vector2(598, 28)
+
+[node name="Node2D17" parent="." unique_id=1225212460 instance=ExtResource("5_lquwl")]
+position = Vector2(616, 98)
+
+[node name="Node2D19" parent="." unique_id=1285892386 instance=ExtResource("5_lquwl")]
+position = Vector2(696, 89)
+
+[node name="Node2D20" parent="." unique_id=901665768 instance=ExtResource("5_lquwl")]
+position = Vector2(762, 34)
+
+[node name="Node2D21" parent="." unique_id=663585831 instance=ExtResource("5_lquwl")]
+position = Vector2(764, 82)
+
+[node name="Node2D22" parent="." unique_id=179713802 instance=ExtResource("5_lquwl")]
+position = Vector2(825, 40)
+
+[node name="Node2D23" parent="." unique_id=2072354340 instance=ExtResource("5_lquwl")]
+position = Vector2(834, 105)
+
+[node name="Node2D24" parent="." unique_id=1066086548 instance=ExtResource("5_lquwl")]
+position = Vector2(890, 42)
+
+[node name="Node2D25" parent="." unique_id=429747806 instance=ExtResource("5_lquwl")]
+position = Vector2(926, 100)
+
+[node name="Node2D26" parent="." unique_id=682384984 instance=ExtResource("5_lquwl")]
+position = Vector2(977, 51)
+
+[node name="Node2D27" parent="." unique_id=992180554 instance=ExtResource("5_lquwl")]
+position = Vector2(988, 98)
+
+[node name="Node2D28" parent="." unique_id=926236533 instance=ExtResource("5_lquwl")]
+position = Vector2(1059, 41)
+
+[node name="Node2D30" parent="." unique_id=1988394295 instance=ExtResource("5_lquwl")]
+position = Vector2(1058, 111)
+
+[node name="Node2D31" parent="." unique_id=931936628 instance=ExtResource("5_lquwl")]
+position = Vector2(1109, 107)
